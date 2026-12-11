@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hypertrophy-app/.github/main/assets/wordmark.png" alt="Hypertrophy" width="420" />
+<img src="https://raw.githubusercontent.com/Hypertrophy-app/.github/main/assets/wordmark.png"/>
 
 **Offline-first strength training for Android.**
 
-<sub>[hypertrophy.app](https://hypertrophy.app) &nbsp;&middot;&nbsp; [Issues](https://github.com/Hypertrophy-app/hypertrophy-android/issues) &nbsp;&middot;&nbsp; [Releases](https://github.com/Hypertrophy-app/hypertrophy-android/releases)</sub>
+<sub>[hypertrophy-app.pages.dev](https://hypertrophy-app.pages.dev) &nbsp;&middot;&nbsp; [Issues](https://github.com/Hypertrophy-app/hypertrophy-android/issues) &nbsp;&middot;&nbsp; [Releases](https://github.com/Hypertrophy-app/hypertrophy-android/releases)</sub>
 
 </div>
+
+---
 
 # hypertrophy-site
 
@@ -27,9 +29,9 @@ scripts/  Deploy-time checks.
 - `/support/` - contact and bug reporting
 - `/404.html` - fallback page
 
-The typefaces and their SIL Open Font License texts are copied from the app's
-`android/core/designsystem` module so the web and the product use the same
-faces. If the app changes its fonts, update them here too.
+The Hanken Grotesk typeface and its SIL Open Font License text are copied from
+the app's `android/core/designsystem` module so the site and the product use the
+same face. If the app changes its font, update it here too.
 
 ## Deploy
 
@@ -48,18 +50,17 @@ moves to the newest upload.
 
 ## Custom domain
 
-`hypertrophy.app` is the canonical host. The domain is delegated to Google
-Cloud DNS, not Cloudflare, so the apex cannot be attached to the Pages project
-yet. An apex custom domain must be a zone on the Cloudflare account that owns
-the Pages project.
+No custom domain is attached yet; `https://hypertrophy-app.pages.dev` is the
+canonical host for now. A custom domain must be a zone on the Cloudflare account
+that owns the Pages project, then added to the `hypertrophy-app` Pages project.
 
-To switch hosts:
+Before attaching one:
 
-1. Move the `hypertrophy.app` zone to Cloudflare and add it as a custom domain
-   on the `hypertrophy-app` Pages project.
-2. Have the privacy policy and terms reviewed and remove the draft notices.
-3. Confirm the operating entity and governing jurisdiction in the terms.
-4. Update the Play Console privacy URL, store listing, and repository links.
+1. Confirm the domain is available and owned by the project.
+2. Add the zone to Cloudflare and attach it to the Pages project.
+3. Have the privacy policy and terms reviewed and remove the draft notices.
+4. Confirm the operating entity and governing jurisdiction in the terms.
+5. Update the Play Console privacy URL, store listing, and repository links.
 
 Until then, use `https://hypertrophy-app.pages.dev` for review and testing.
 

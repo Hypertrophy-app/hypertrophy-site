@@ -1,39 +1,39 @@
 @font-face {
-  font-family: "Space Grotesk";
-  src: url("fonts/space_grotesk_bold.ttf") format("truetype");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Space Grotesk";
-  src: url("fonts/space_grotesk_semibold.ttf") format("truetype");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Plus Jakarta Sans";
-  src: url("fonts/plus_jakarta_sans_regular.ttf") format("truetype");
+  font-family: "Hanken Grotesk";
+  src: url("fonts/hanken_grotesk_regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Plus Jakarta Sans";
-  src: url("fonts/plus_jakarta_sans_medium.ttf") format("truetype");
+  font-family: "Hanken Grotesk";
+  src: url("fonts/hanken_grotesk_medium.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "JetBrains Mono";
-  src: url("fonts/jetbrains_mono_medium.ttf") format("truetype");
-  font-weight: 500;
+  font-family: "Hanken Grotesk";
+  src: url("fonts/hanken_grotesk_semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("fonts/hanken_grotesk_bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("fonts/hanken_grotesk_extrabold.ttf") format("truetype");
+  font-weight: 800;
   font-style: normal;
   font-display: swap;
 }
@@ -79,7 +79,7 @@ body {
   margin: 0;
   background: var(--canvas);
   color: var(--text);
-  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-family: "Hanken Grotesk", system-ui, sans-serif;
   font-size: 17px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -168,9 +168,9 @@ main {
 .eyebrow {
   margin: 0 0 24px;
   color: var(--ember);
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Hanken Grotesk", system-ui, sans-serif;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
@@ -178,7 +178,7 @@ main {
 h1,
 h2,
 h3 {
-  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-family: "Hanken Grotesk", system-ui, sans-serif;
   color: var(--text);
   letter-spacing: -0.025em;
 }
